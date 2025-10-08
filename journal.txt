@@ -2,3 +2,5 @@
 [2025-Oct-08 10:18] Sad - I'm going through something
 [2025-Oct-08 13:25] Excited - Let's see if this works
 [2025-Oct-08 15:44] Happy - I'm excited to test this
+[2025-Oct-08 18:04] Happy - Learning Rust make me feel happy
+[2025-Oct-08 18:28] Happy - I'm testing my project for a Journal
