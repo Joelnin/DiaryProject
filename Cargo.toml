@@ -1,0 +1,11 @@
+[package]
+name = "DiaryProject"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+path = "src/diary.rs"
+name = "Diary_Project"
+
+[dependencies]
+chrono = "0.4"
