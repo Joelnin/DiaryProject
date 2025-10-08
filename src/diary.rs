@@ -45,20 +45,7 @@ fn get_new_entry() {
     let date_now = Local::now();
     let date_formatted = date_now.format("%Y-%b-%d %H:%M").to_string();
 
-    // let mut mood = String::new();
-    // println!("In three words, tell me your mood");
-    // io::stdin().read_line(&mut mood).expect("Error reading line");
-    // // println!("Your mood is: {mood}");
-    // let mood = mood.trim();
-
     let mood = get_input("In three words, tell me your mood".to_string());
-
-
-    // let mut thoughts  = String::new();
-    // println!("What are your thoughts now?");
-    // io::stdin().read_line(&mut thoughts).expect("Error reading line");
-    // // println!("Your feelings are: {}", thoughts);
-    // let thoughts = thoughts.trim();
 
     let thoughts = get_input("What are your thoughts now?".to_string());
 
